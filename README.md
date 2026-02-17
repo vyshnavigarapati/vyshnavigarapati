@@ -1,16 +1,8 @@
 ## Hi there 👋
-
-Hi, I’m Vyshnavi 👋
-Aspiring Data Professional passionate about transforming raw data into meaningful insights.
-Interested in Data Analysis, Data Engineering, and Data Science, with hands-on experience in SQL, Python, and Power BI.
-I enjoy building real-world data projects, creating dashboards, and solving business problems using data-driven approaches.
-Currently focused on strengthening analytics, data modeling, and engineering skills to grow into a successful data professional.
-About Me
-
-- Fresher with hands-on real-world data analytics projects  
-- Skilled in data cleaning, analysis, visualization, and reporting  
-- Interested in business analytics, KPIs, and data storytelling  
-- Continuously learning to build data-driven solutions  
+I am an aspiring Data Analyst with a strong interest in understanding data, finding patterns, and generating meaningful insights that support real-world decision making.
+I enjoy working on data analysis, visualization, and problem-solving through hands-on projects, 
+and I am continuously learning to improve my analytical thinking and technical skills.
+My goal is to grow into a skilled data professional who can transform raw data into clear, useful, and impactful business insights.”
 
 ---
 
