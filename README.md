@@ -1,8 +1,6 @@
-## Hi there 👋
-I am an aspiring Data Analyst with a strong interest in understanding data, finding patterns, and generating meaningful insights that support real-world decision making.
-I enjoy working on data analysis, visualization, and problem-solving through hands-on projects, 
-and I am continuously learning to improve my analytical thinking and technical skills.
-My goal is to grow into a skilled data professional who can transform raw data into clear, useful, and impactful business insights.”
+## Hi there
+I am a motivated and dedicated individual with a strong interest in learning new skills and working on meaningful projects. I enjoy problem-solving, continuous improvement, and taking responsibility for the work I do.
+I am adaptable, detail-oriented, and open to working across different domains and roles. I believe in consistent learning, teamwork, and delivering quality results in any opportunity I take up.an aspiring Data Analyst with a strong interest in understanding data, finding patterns, and generating meaningful insights that support real-world decision making.
 
 ---
 
