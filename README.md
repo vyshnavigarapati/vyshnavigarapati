@@ -4,10 +4,7 @@ I am adaptable, detail-oriented, and open to working across different domains an
 
 ---
 
-## Career Goal
 
-To start my career in Data Analytics / Data Engineering  
-and grow into a Data Scientist within the next few years.
 ## Connect With Me
 
 - 🔗 LinkedIn: www.linkedin.com/in/vyshnavi-garapati-544876255
